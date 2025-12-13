@@ -1,2 +1,0 @@
-# Maza-bot
-Bot WhatsApp 
